@@ -1,0 +1,14 @@
+cat > requirements.txt << 'EOF'
+yt-dlp
+faster-whisper
+ffmpeg-python
+numpy
+opencv-python
+scipy
+tqdm
+ultralytics
+streamlit
+streamlit-player
+pillow
+openai-whisper
+EOF
